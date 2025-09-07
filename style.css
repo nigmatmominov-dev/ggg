@@ -1,0 +1,127 @@
+*{
+margin: 0;
+padding: 0;
+list-style: none;
+box-sizing: border-box;
+text-decoration: none;
+
+}
+
+
+header{
+background-color: rgba(40, 40, 41, 1);
+
+
+}
+
+
+.navbar{
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 15px 100px;
+}
+
+.menulist{
+display: flex;
+gap: 30px;
+
+}
+
+
+
+
+.listitem >a{
+color: white;
+font-family: inter;
+font-weight: 500;
+font-style:normal;
+font-size: 18px;
+}
+
+
+.title_wrapper{
+display: flex;
+justify-content: center;
+margin-top: 114px;
+}
+
+
+.website_wrapper{
+font-family: inter;
+font-weight: 500;
+font-style: Medium;
+font-size: 88px;
+width: 743px;
+text-align: center;
+}
+
+.card{
+width: 393px;
+}
+
+
+.card_title{
+font-family: Inter;
+font-weight: 600;
+font-style: Semi Bold;
+font-size: 28px;
+text-align: center;
+margin-top: 30px;
+margin-top: 10px;
+
+
+}
+
+.card_dis{
+font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+color: rgba(81,81,81);
+line-height: 23px;
+
+text-align: center}
+
+
+
+
+
+.card_wrapper{
+  margin-top: 114px;
+
+display: flex;
+justify-content: center;
+  margin-bottom: 0px;
+
+
+
+
+
+
+
+}
+
+.bgg{
+display: flex;
+justify-content: center;
+justify-content: space-evenly;
+}
+
+
+
+
+
+.navbarr{
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 15px 100px;
+margin-top: 200px;
+}
+
+
+
+
+
+
